@@ -4,18 +4,18 @@ API REST complète avec authentification JWT, gestion des utilisateurs et systè
 
 ## 📋 Table des matières
 
-- [Fonctionnalités](#fonctionnalités)
-- [Technologies utilisées](#technologies-utilisées)
-- [Architecture](#architecture)
-- [Installation](#installation)
-- [Configuration](#configuration)
-- [Utilisation](#utilisation)
-- [Routes API](#routes-api)
-- [Authentification et autorisation](#authentification-et-autorisation)
-- [Gestion des rôles](#gestion-des-rôles)
-- [Modèle de données](#modèle-de-données)
-- [Sécurité](#sécurité)
-- [Concepts clés NestJS](#concepts-clés-nestjs)
+- [Fonctionnalités](#-fonctionnalités)
+- [Technologies utilisées](#-technologies-utilisées)
+- [Architecture](#-architecture)
+- [Installation](#-installation)
+- [Configuration](#-configuration)
+- [Utilisation](#-utilisation)
+- [Routes API](#-routes-api)
+- [Authentification et autorisation](#-authentification-et-autorisation)
+- [Gestion des rôles](#-gestion-des-rôles)
+- [Modèle de données](#-modèle-de-données)
+- [Sécurité](#-sécurité)
+- [Concepts clés NestJS](#-concepts-clés-nestjs)
 
 ---
 
